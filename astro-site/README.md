@@ -2,7 +2,7 @@
 
 This directory uses the actual [Astro Theme ThoughtLite](https://github.com/tuyuritio/astro-theme-thought-lite) template by tuyuritio, version 0.41.1, under GPL-3.0. See LICENSE. Upstream layout, components, content lists, pagination, tags, theme switcher and heatmap are retained.
 
-Site modifications: determine identity and navigation; local/system font fallbacks; existing Waline, blog Agent, search and music widgets; original-URL redirects; scoped compatibility pages for photo maps, travel diaries and static resources. Optional upstream navigation transitions are disabled so the original page scripts initialize reliably.
+Site modifications: determine identity and navigation; local/system font fallbacks; article typography overrides in `src/styles/determine.css`; existing Waline, blog Agent, search and music widgets; original-URL redirects; scoped compatibility pages for photo maps, travel diaries and static resources. Optional upstream navigation transitions are disabled so the original page scripts initialize reliably.
 
 ## Build
 

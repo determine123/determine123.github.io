@@ -24,3 +24,31 @@ body{user-select:text}
 .agent-messages{display:grid;align-content:start;gap:10px;min-height:120px;max-height:34vh;overflow:auto;padding:13px 16px;border-block:1px solid var(--line);overscroll-behavior:contain}.agent-message{max-width:94%;padding:10px 12px;border:1px solid var(--line);border-radius:5px;background:var(--thought-soft);font-size:13px;line-height:1.85;overflow-wrap:anywhere}.agent-message p{margin:0;white-space:pre-line}.agent-message-bot{display:grid;grid-template-columns:13px 1fr;gap:7px}.agent-message-user{justify-self:end;background:var(--card-solid)}.agent-message-mark{color:var(--accent)}.agent-links{display:grid;gap:5px;margin-top:9px}.agent-link{display:flex;justify-content:space-between;gap:10px;padding:7px 9px;border:1px solid var(--line);border-radius:4px;font-size:12px;color:var(--accent)}.agent-link::after{content:'↗'}
 .agent-form{display:flex;gap:8px;padding:12px 15px}.agent-form input{min-width:0;flex:1;padding:10px 12px;border:1px solid var(--line-strong);border-radius:4px;color:var(--ink);background:var(--thought-bg);font-size:13px}.agent-form button{border:1px solid var(--line-strong);border-radius:4px;background:var(--thought-soft);color:var(--ink);font-size:12px;padding:0 12px}.agent-form button:disabled{opacity:.5}.agent-foot{display:flex;justify-content:space-between;gap:10px;padding:0 16px 13px;color:var(--faint);font:10px/1.6 var(--mono)}
 @media(max-width:540px){.space-agent-launcher{right:16px;bottom:78px}.space-agent-launcher .space-agent-label{display:none}.space-agent-dialog{right:14px;bottom:130px}.thought-calendar-grid{scrollbar-width:thin}}
+
+/* Article reading experience: site-specific overrides over ThoughtLite defaults. */
+#page-content main>header h1{line-height:1.28;letter-spacing:-.01em;text-wrap:balance}
+#page-content main>header{margin-bottom:.25rem}
+#page-content .markdown{line-height:1.9;letter-spacing:.012em;text-align:justify;text-justify:inter-ideograph;overflow-wrap:anywhere}
+#page-content .markdown,
+#page-content .markdown section{row-gap:1.05em}
+#page-content .markdown :is(h1,h2,h3,h4,h5,h6){line-height:1.42;text-align:left;text-wrap:balance;scroll-margin-top:5.5rem}
+#page-content .markdown :is(h2,h3){margin-top:.7em;padding-bottom:.35em}
+#page-content .markdown h2{border-bottom:1px solid var(--shadow-color)}
+#page-content .markdown h3{font-size:1.2em}
+#page-content .markdown a:not([target="_blank"],[data-footnote-ref],[data-footnote-backref])::after{content:none}
+#page-content .markdown :is(h1,h2,h3,h4,h5,h6)[id] a::after{content:"# ";margin:0 .3em;font-size:.8em;font-weight:normal;opacity:0;transition:opacity .15s ease-in-out}
+#page-content .markdown :is(h1,h2,h3,h4,h5,h6)[id] a:hover::after{opacity:1}
+#page-content .markdown :is(ul,ol){padding-inline-start:1.5em}
+#page-content .markdown li::marker{color:var(--secondary-color)}
+#page-content .markdown li>:is(ul,ol){margin-block-start:.35em}
+#page-content .markdown blockquote{border-inline-start:3px solid var(--primary-color);background-color:var(--block-color);border-radius:0 .5rem .5rem 0;padding:.85em 1.1em}
+#page-content .markdown :not(pre)>code{border:1px solid var(--shadow-color);overflow-wrap:anywhere}
+#page-content .markdown pre{overflow-x:auto}
+#page-content .markdown table{width:100%;font-size:.95em}
+#page-content .markdown :is(th,td){padding:.6em .8em;border-bottom:1px solid var(--shadow-color);vertical-align:top}
+#page-content .markdown td{text-align:left}
+#page-content .markdown tbody tr:nth-child(even){background-color:color-mix(in srgb,var(--block-color) 45%,transparent)}
+#page-content .markdown figure:has(img){display:block;align-self:center;width:fit-content;max-width:100%}
+#page-content .markdown figure img{border-radius:.5rem;box-shadow:0 6px 24px #00000010}
+#page-content .markdown figcaption{margin-top:.5em;color:var(--secondary-color);font-weight:normal}
+@media(max-width:640px){#page-content .markdown{text-align:left;line-height:1.85;letter-spacing:0}#page-content .markdown :is(h2,h3){margin-top:1em}}
