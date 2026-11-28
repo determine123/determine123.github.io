@@ -3,7 +3,15 @@
     "name": "AI-Infra-study",
     "html_url": "https://github.com/determine123/AI-Infra-study",
     "description": "init to record my learning path of AI Infra, especially on inference.",
-    "language": "HTML",
+    "language": "JavaScript",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "aureum-creation-hub",
+    "html_url": "https://github.com/determine123/aureum-creation-hub",
+    "description": "AUREUM creation sharing hub on Monad",
+    "language": "JavaScript",
     "fork": false,
     "archived": false
   },
@@ -11,7 +19,7 @@
     "name": "CDUT-Application",
     "html_url": "https://github.com/determine123/CDUT-Application",
     "description": "成都理工大学飞跃手册：考研、推免、留学、就业与真实经验",
-    "language": "HTML",
+    "language": "Python",
     "fork": false,
     "archived": false
   },
@@ -24,9 +32,25 @@
     "archived": false
   },
   {
+    "name": "CompanyAgent-INTERCITY-HACK-2026",
+    "html_url": "https://github.com/determine123/CompanyAgent-INTERCITY-HACK-2026",
+    "description": null,
+    "language": "Python",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "de_tem.github.io",
     "html_url": "https://github.com/determine123/de_tem.github.io",
     "description": "Github Pages template for academic personal websites, forked from mmistakes/minimal-mistakes",
+    "language": "JavaScript",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "decade-teaser",
+    "html_url": "https://github.com/determine123/decade-teaser",
+    "description": "DECADE - documentary-style life simulation teaser",
     "language": "JavaScript",
     "fork": false,
     "archived": false
@@ -58,7 +82,7 @@
   {
     "name": "determine123",
     "html_url": "https://github.com/determine123/determine123",
-    "description": null,
+    "description": "GitHub profile of determine — AI Infra, LLM agents, and developer tools.",
     "language": null,
     "fork": false,
     "archived": false
@@ -80,10 +104,34 @@
     "archived": false
   },
   {
+    "name": "imds-compliance-workflow",
+    "html_url": "https://github.com/determine123/imds-compliance-workflow",
+    "description": "Independent IMDS data-review workflow demo: Python API, Excel evidence, Power Automate and optional SharePoint integration. Synthetic data only.",
+    "language": "Python",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "jAutoVenue",
     "html_url": "https://github.com/determine123/jAutoVenue",
     "description": "SJTU sports venue manual booking assistant Edge extension",
-    "language": "Python",
+    "language": "JavaScript",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "LifeMemory",
+    "html_url": "https://github.com/determine123/LifeMemory",
+    "description": "拾光 LifeMemory — Local-first Android life journal with audio recording, offline transcription, speaker labels and 50-character daily recaps.",
+    "language": null,
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "LifeMemory-Android",
+    "html_url": "https://github.com/determine123/LifeMemory-Android",
+    "description": "Local-first Android journal with four daily recaps, offline transcription, speaker labels and source-linked memories. Bring your own AI provider.",
+    "language": "Java",
     "fork": false,
     "archived": false
   },
@@ -136,11 +184,43 @@
     "archived": false
   },
   {
+    "name": "sjtu-canvas-reminder",
+    "html_url": "https://github.com/determine123/sjtu-canvas-reminder",
+    "description": "SJTU Canvas 签到提醒：Edge 扩展、可视化 ZBar 扫码、自动签到、课程监控与课前提醒",
+    "language": "JavaScript",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "sjtu-lab-safety-learning-assistant",
+    "html_url": "https://github.com/determine123/sjtu-lab-safety-learning-assistant",
+    "description": "SJTU 实验室安全教育学习辅助浏览器扩展",
+    "language": "JavaScript",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "SJTU-SAA-Graduate-Resources",
+    "html_url": "https://github.com/determine123/SJTU-SAA-Graduate-Resources",
+    "description": "上海交通大学航空航天学院研究生学习资料整理：课程导航、公开资源索引与个人学习成果，逐项审阅收录。",
+    "language": "Python",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "SJTU_SignIn_Monitor",
     "html_url": "https://github.com/determine123/SJTU_SignIn_Monitor",
     "description": "Canvas attendance monitor and click-activated Edge extension",
-    "language": "Python",
+    "language": "JavaScript",
     "fork": false,
+    "archived": false
+  },
+  {
+    "name": "Agentero",
+    "html_url": "https://github.com/determine123/Agentero",
+    "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+    "language": null,
+    "fork": true,
     "archived": false
   },
   {
@@ -211,6 +291,30 @@
     "name": "benchflow",
     "html_url": "https://github.com/determine123/benchflow",
     "description": "Research infra for creating RL environments, post-training, and evals.",
+    "language": null,
+    "fork": true,
+    "archived": false
+  },
+  {
+    "name": "cron-descriptor",
+    "html_url": "https://github.com/determine123/cron-descriptor",
+    "description": "A Python library that converts cron expressions into human readable strings.",
+    "language": null,
+    "fork": true,
+    "archived": false
+  },
+  {
+    "name": "DeepInfer",
+    "html_url": "https://github.com/determine123/DeepInfer",
+    "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+    "language": null,
+    "fork": true,
+    "archived": false
+  },
+  {
+    "name": "DeepSeek-Coder",
+    "html_url": "https://github.com/determine123/DeepSeek-Coder",
+    "description": "DeepSeek Coder: Let the Code Write Itself",
     "language": null,
     "fork": true,
     "archived": false
@@ -320,8 +424,8 @@
     "archived": false
   },
   {
-    "name": "determine",
-    "html_url": "https://github.com/determine123/determine",
+    "name": "determine123.github.io",
+    "html_url": "https://github.com/determine123/determine123.github.io",
     "description": "vuepress2.x + vuepress-theme-hope blog source",
     "language": "HTML",
     "fork": true,
@@ -368,9 +472,25 @@
     "archived": false
   },
   {
+    "name": "handy-multi-agent",
+    "html_url": "https://github.com/determine123/handy-multi-agent",
+    "description": "This is a multi agent tutorial based on the CAMEL framework, aimed at understanding how to build an Agent Society from the ground up!",
+    "language": null,
+    "fork": true,
+    "archived": false
+  },
+  {
     "name": "infracost",
     "html_url": "https://github.com/determine123/infracost",
     "description": "Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left!",
+    "language": null,
+    "fork": true,
+    "archived": false
+  },
+  {
+    "name": "local-deep-research",
+    "html_url": "https://github.com/determine123/local-deep-research",
+    "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
     "language": null,
     "fork": true,
     "archived": false
@@ -420,6 +540,14 @@
     "html_url": "https://github.com/determine123/papers-notebook",
     "description": ":page_facing_up: :cn: :page_with_curl: 论文阅读笔记（分布式系统、虚拟化、机器学习）Papers Notebook (Distributed System, Virtualization, Machine Learning)",
     "language": null,
+    "fork": true,
+    "archived": false
+  },
+  {
+    "name": "qq-zone-assistant",
+    "html_url": "https://github.com/determine123/qq-zone-assistant",
+    "description": "QQ 空间相册下载 chrome 插件",
+    "language": "JavaScript",
     "fork": true,
     "archived": false
   },

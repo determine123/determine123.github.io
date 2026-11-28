@@ -3,6 +3,9 @@ about:
   linkroll: ○○连结
 contents: 目录
 home:
+  contributions: 开源贡献
+  contributor: 贡献者
+  contributors_link: 贡献者名单 ↗
   heatmap:
     empty: 无字
     jotting:
@@ -11,6 +14,7 @@ home:
       other: 文记 {count} 篇
   latest: 最新内容
   prefaces: 序文一览
+  synced_at: 数据同步于 {date}
 jotting:
   empty: 暂无随笔
   tag: 标签

@@ -1,0 +1,25 @@
+{
+  "syncedAt": "2026-11-28",
+  "items": [
+    {
+      "repository": "SurviveSJTU/SurviveSJTUManual",
+      "repositoryUrl": "https://github.com/SurviveSJTU/SurviveSJTUManual",
+      "contributorsUrl": "https://github.com/SurviveSJTU/SurviveSJTUManual/graphs/contributors",
+      "description": "参与《上海交通大学生存手册》文档维护，更新贡献步骤与可选电子书构建环境要求。",
+      "commits": [
+        {
+          "sha": "d80037d",
+          "message": "docs: 更新贡献步骤与可选电子书构建环境要求 (#92)",
+          "url": "https://github.com/SurviveSJTU/SurviveSJTUManual/commit/d80037d0486a56adbff809f65a73e2e9d138b943",
+          "date": "2026-11-27"
+        }
+      ],
+      "pullRequests": [
+        {
+          "number": 92,
+          "url": "https://github.com/SurviveSJTU/SurviveSJTUManual/pull/92"
+        }
+      ]
+    }
+  ]
+}

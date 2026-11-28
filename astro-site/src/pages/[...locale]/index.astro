@@ -7,6 +7,7 @@ import Base from "$layouts/Base.astro";
 import Heatmap from "$components/Heatmap.astro";
 import Logo from "$icons/site-logo.svg";
 import i18nit from "$i18n";
+import githubContributions from "../../data/github-contributions.json";
 
 export async function getStaticPaths() {
 	// Create path for each locale, omitting default locale from URL
@@ -92,6 +93,41 @@ const { Content } = preface ? await render(preface) : ({} as any);
 					<a href={getRelativeLocaleUrl(locale, "/preface")} class="self-end my-2 text-sm text-secondary">
 						—— {Time.toLocaleDateString(preface.data.timestamp, locale)}
 					</a>
+				</section>
+			)
+		}
+
+		{
+			githubContributions.items.length > 0 && (
+				<section class="flex flex-col gap-3">
+					<h4>{t("home.contributions")}</h4>
+					{githubContributions.items.map(item => (
+						<article class="flex flex-col gap-2 border-b border-primary pb-4">
+							<div class="flex flex-wrap items-center justify-between gap-2">
+								<a href={item.repositoryUrl} class="link font-mono text-sm">{item.repository}</a>
+								<span class="text-secondary text-xs">{t("home.contributor")}</span>
+							</div>
+							<p class="text-sm">{item.description}</p>
+							<ul class="flex flex-col gap-1 text-sm">
+								{item.commits.map(commit => (
+									<li>
+										<a href={commit.url} class="link font-mono text-xs">{commit.sha}</a>
+										<span class="text-secondary"> · {commit.date}</span>
+										<span> · {commit.message}</span>
+									</li>
+								))}
+							</ul>
+							<div class="flex flex-wrap items-center gap-3 text-xs">
+								{item.pullRequests.map(pull => (
+									<a href={pull.url} class="link font-mono">PR #{pull.number}</a>
+								))}
+								<a href={item.contributorsUrl} class="link">{t("home.contributors_link")}</a>
+								<time datetime={githubContributions.syncedAt} class="text-secondary font-mono">
+									{t("home.synced_at", { date: githubContributions.syncedAt })}
+								</time>
+							</div>
+						</article>
+					))}
 				</section>
 			)
 		}

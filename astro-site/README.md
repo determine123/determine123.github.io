@@ -19,3 +19,7 @@ python .github/scripts/verify_astro.py
 Jekyll is a lossless content import step, not the final frontend. Astro produces the deployed site. Generated content and copied assets are excluded from Git. Source content remains in `_posts`, `_essays`, `_learning`, and the existing pages, so there is one editable source for each record. The importer fails on missing content instead of silently omitting it.
 
 Historical URLs redirect to native note/jotting pages. Original comment-path attributes are retained, keeping existing discussions attached. No content-wide Creative Commons license is introduced; original authorship and rights remain as stated in the original pages. The GPL applies to theme code, not automatically to the articles or photographs.
+
+## Contribution spotlight
+
+The homepage contribution module reads `src/data/github-contributions.json`. Refresh it from the upstream repository's commit history and keep `syncedAt` accurate; no component changes are needed when adding another contribution entry.

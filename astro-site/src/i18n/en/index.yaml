@@ -3,6 +3,9 @@ about:
   linkroll: Linkroll
 contents: Contents
 home:
+  contributions: Open Source
+  contributor: Contributor
+  contributors_link: Contributors ↗
   heatmap:
     empty: No words
     jotting:
@@ -13,6 +16,7 @@ home:
       other: '{count} notes'
   latest: Latest
   prefaces: Prefaces
+  synced_at: Synced on {date}
 jotting:
   empty: No jottings available
   tag: Tag
