@@ -101,6 +101,8 @@ def main():
             "SJTU Canvas Attendance Reminder: Website and Interactive Guide",
         "Writing | SJTU Canvas 签到提醒：官网与交互式教程上线":
             "Writing | SJTU Canvas Attendance Reminder: Website and Interactive Guide",
+        "Writing |  SJTU Canvas 签到提醒：官网与交互式教程上线":
+            "Writing | SJTU Canvas Attendance Reminder: Website and Interactive Guide",
         "SJTU Canvas 签到提醒：官网与交互式教程上线 | determine":
             "SJTU Canvas Attendance Reminder: Website and Interactive Guide | determine",
         "#上海交大": "# SJTU",
