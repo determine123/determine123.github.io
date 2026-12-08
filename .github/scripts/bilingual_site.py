@@ -95,6 +95,19 @@ def main():
             "Master’s student at Shanghai Jiao Tong University and graduate of Chengdu University of Technology. Notes on AI agents, AI infrastructure, learning and cycling.",
         "。上海交通大学硕士在读，成都理工大学本科。":
             ". I’m a master’s student at Shanghai Jiao Tong University and a graduate of Chengdu University of Technology.",
+        # Manual overrides for project names and proper nouns that machine
+        # translation cannot render reliably.
+        "SJTU Canvas 签到提醒：官网与交互式教程上线":
+            "SJTU Canvas Attendance Reminder: Website and Interactive Guide",
+        "Writing | SJTU Canvas 签到提醒：官网与交互式教程上线":
+            "Writing | SJTU Canvas Attendance Reminder: Website and Interactive Guide",
+        "SJTU Canvas 签到提醒：官网与交互式教程上线 | determine":
+            "SJTU Canvas Attendance Reminder: Website and Interactive Guide | determine",
+        "#上海交大": "# SJTU",
+        "上海交大": "SJTU",
+        "项目; 开源; 浏览器扩展; 上海交大": "Projects; Open Source; Browser Extension; SJTU",
+        "整理 SJTU Canvas 签到提醒的最新进展：项目官网、交互式教程、可视化 ZBar 扫码、可选自动签到、直播追帧与手机推送，以及明确的隐私边界。":
+            "Latest on SJTU Canvas Attendance Reminder: project website, interactive guide, visual ZBar scanning, optional automatic check-in, live-stream catch-up and mobile push, with clear privacy boundaries.",
     })
     strings = set()
     for page in pages:
